@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="handler"
+            type="com.mahditaz.cling.SettingsClickHandlers" />
+    </data>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".SettingsFragment">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/changeThemeTextBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/yellow_rounded_bg_2"
+                android:onClick="@{handler::openThemeSettings}"
+                android:padding="10dp"
+                android:text="Change theme"
+                android:textColor="@color/textColor"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/userManualTextBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/yellow_rounded_bg_2"
+                android:onClick="@{handler::openUserManual}"
+                android:padding="10dp"
+                android:text="View user manual"
+                android:textColor="@color/textColor"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/devInfoTextBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/yellow_rounded_bg_2"
+                android:onClick="@{handler::openDevInfo}"
+                android:padding="10dp"
+                android:text="View developer information"
+                android:textColor="@color/textColor"
+                android:textSize="22sp" />
+        </LinearLayout>
+    </FrameLayout>
+</layout>

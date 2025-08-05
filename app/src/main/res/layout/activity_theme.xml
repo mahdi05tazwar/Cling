@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".ThemeActivity">
+
+        <TextView
+            android:id="@+id/themeActivityHeaderText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="@string/app_name"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/themeActivityTitleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@color/yellow1"
+            android:padding="10dp"
+            android:text="Change theme"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/themeActivityHeaderText" />
+
+        <RadioGroup
+            android:id="@+id/RG"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:layout_constraintEnd_toEndOf="@+id/colourSettingText"
+            app:layout_constraintStart_toStartOf="@+id/colourSettingText"
+            app:layout_constraintTop_toBottomOf="@+id/colourSettingText">
+
+            <RadioButton
+                android:id="@+id/rbY"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/yellow1"
+                android:text="Yellow"
+                android:textColor="@color/yellow1"
+                android:textSize="20sp" />
+
+            <RadioButton
+                android:id="@+id/rbP"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/purple1"
+                android:text="Purple"
+                android:textColor="@color/purple1"
+                android:textSize="20sp" />
+
+            <RadioButton
+                android:id="@+id/rbG"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/green1"
+                android:text="Green"
+                android:textColor="@color/green1"
+                android:textSize="20sp" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/colourSettingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:text="Set theme colour"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/themeActivityTitleText" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

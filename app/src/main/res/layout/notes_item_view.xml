@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="Note"
+            type="com.mahditaz.cling.StickyNotes" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="2dp"
+        android:background="@drawable/yellow_rounded_bg"
+        android:orientation="vertical"
+        android:padding="6dp">
+
+        <EditText
+            android:id="@+id/noteText"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:backgroundTint="@android:color/transparent"
+            android:gravity="center"
+            android:hint="Empty sticky note! Tap here to start writing. (Max length: 100 characters)"
+            android:lines="8"
+            android:maxLength="100"
+            android:text="@={Note.note}"
+            android:textColor="@color/textColor"
+            android:textColorHint="@color/hintColor"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+</layout>

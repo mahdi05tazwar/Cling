@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Cling" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/yellow2</item>
+    </style>
+
+    <style name="PurpleTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple2</item>
+    </style>
+
+    <style name="GreenTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green2</item>
+    </style>
+</resources>
